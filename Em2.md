@@ -1,2 +1,9 @@
-Welcome to the Emprendimiento-2023 wiki!
-ffsfew
+##  Proyecto de Tecnología 
+
+###  Nombre del proyecto:
+
+### Integrantes 
+* Coordinador:
+* Jefe de Plataforma:
+* Diseñador:
+* Administrativo: 
