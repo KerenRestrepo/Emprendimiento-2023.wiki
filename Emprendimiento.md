@@ -3,7 +3,7 @@
 ###  Nombre del proyecto:
 
 ### Integrantes 
-* Coordinador:
-* Jefe de Plataforma:
-* Diseñador:
-* Administrativo: 
+* Coordinador:Keren Restrepo
+* Jefe de Plataforma:Tatiana Jaramillo
+* Diseñador:Valentina Montoya
+* Administrativo: Maikel Fornerino
