@@ -1,6 +1,6 @@
 ##  Proyecto de Tecnología 
 
-###  Nombre del proyecto:
+###  Nombre del proyecto: Nachitodo
 
 ### Integrantes 
 * Coordinador:Keren Restrepo
